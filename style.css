@@ -1,1 +1,9 @@
 /* Add styles here */
+#message-input {
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-size: 16px;
+  width: 80%;
+  z-index: 100;
+  position: relative;
+}
